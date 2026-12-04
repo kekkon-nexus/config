@@ -17,9 +17,6 @@
 			"@commitlint/cli": "^21.2.4",
 			"@commitlint/types": "^21.2.3",
 			"@types/bun": "latest",
-			"oxfmt": "0.79.0",
-			"oxlint": "1.94.0",
-			"tsrs": "7.1.0-beta.tsrs4",
 			"vite": "npm:@voidzero-dev/vite-plus-core@^8.3.8001",
 			"vite-plus": "^1.8.0"
 		},
@@ -149,10 +146,7 @@
 		"eslint-plugin-react-refresh": "catalog:upstream",
 		"eslint-plugin-unicorn": "catalog:upstream",
 		"eslint-plugin-vue": "catalog:upstream",
-		"oxfmt": "catalog:",
-		"oxlint": "catalog:",
 		"tailwindcss": "catalog:upstream",
-		"tsrs": "catalog:",
 		"typescript-eslint": "catalog:upstream",
 		"vite-plus": "catalog:"
 	},
