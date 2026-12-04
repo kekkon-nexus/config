@@ -17,8 +17,8 @@
 			"@commitlint/cli": "^21.2.4",
 			"@commitlint/types": "^21.2.3",
 			"@types/bun": "latest",
-			"vite": "npm:@voidzero-dev/vite-plus-core@^8.3.8001",
-			"vite-plus": "^1.8.0"
+			"vite": "npm:@voidzero-dev/vite-plus-core@^8.4.0",
+			"vite-plus": "^1.9.0"
 		},
 		"catalogs": {
 			"create": {
@@ -27,7 +27,7 @@
 				"@optique/core": "^1.4.0",
 				"@optique/run": "^1.4.0",
 				"magic-string": "^1.4.5",
-				"oxc-parser": ">=0.159.0 <1"
+				"oxc-parser": ">=0.161.0 <1"
 			},
 			"prod": {
 				"@commitlint/config-conventional": "^21.2.4",
@@ -154,10 +154,10 @@
 		"@commitlint/cli": "^21.2.4",
 		"@nuxt/eslint-plugin": "^1.17.0",
 		"eslint-plugin-better-tailwindcss": "^4.11.0",
-		"oxfmt": ">=0.79.0 <1",
-		"oxlint": "^1.94.0",
-		"tsrs": "^7.1.0-beta.tsrs4",
-		"vite-plus": "^1.8.0"
+		"oxfmt": ">=0.81.0 <1",
+		"oxlint": "^1.96.0",
+		"tsrs": "^7.1.0-beta.tsrs7",
+		"vite-plus": "^1.9.0"
 	},
 	"peerDependenciesMeta": {
 		"@commitlint/cli": {
