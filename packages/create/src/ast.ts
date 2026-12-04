@@ -1,11 +1,14 @@
 import {
 	type ExportDefaultDeclarationKind,
 	type ObjectExpression,
+	type ObjectMethodProperty,
 	type ObjectProperty,
 	type Program,
 } from "oxc-parser";
 
-function keyName(property: ObjectProperty): string | undefined {
+function keyName(
+	property: ObjectProperty | ObjectMethodProperty,
+): string | undefined {
 	const { key } = property;
 	if (key.type === "Identifier") return key.name;
 	if ("value" in key) return String(key.value);
@@ -15,7 +18,7 @@ function keyName(property: ObjectProperty): string | undefined {
 export function prop(
 	object: ObjectExpression,
 	name: string,
-): ObjectProperty | undefined {
+): ObjectProperty | ObjectMethodProperty | undefined {
 	for (const property of object.properties) {
 		if (property.type !== "Property" || property.computed) continue;
 		if (keyName(property) === name) return property;
