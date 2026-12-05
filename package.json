@@ -68,7 +68,7 @@
 		".editorconfig",
 		".vscode",
 		"dist",
-		"src/ts"
+		"ts"
 	],
 	"type": "module",
 	"imports": {
@@ -77,8 +77,8 @@
 	"exports": {
 		"./editorconfig": "./.editorconfig",
 		"./vscode/*": "./.vscode/*.json",
-		"./ts": "./src/ts/tsconfig.json",
-		"./ts/*": "./src/ts/tsconfig.*.json",
+		"./ts": "./ts/tsconfig.json",
+		"./ts/*": "./ts/tsconfig.*.json",
 		"./commitlint": "./src/commitlint/index.ts",
 		"./commitlint/*": "./src/commitlint/*.ts",
 		"./oxfmt": "./src/oxfmt/index.ts",
@@ -96,8 +96,8 @@
 		"exports": {
 			"./editorconfig": "./.editorconfig",
 			"./vscode/*": "./.vscode/*.json",
-			"./ts": "./src/ts/tsconfig.json",
-			"./ts/*": "./src/ts/tsconfig.*.json",
+			"./ts": "./ts/tsconfig.json",
+			"./ts/*": "./ts/tsconfig.*.json",
 			"./commitlint": {
 				"types": "./dist/commitlint/index.d.ts",
 				"default": "./dist/commitlint/index.js"
