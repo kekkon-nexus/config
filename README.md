@@ -31,7 +31,7 @@ new configs or patching the existing ones.
 
 Requires:
 
-- Node.js >= 24.12
+- Node.js >= 24.14
 - TypeScript 7, through [`tsrs`](https://github.com/oxc-project/tsrs)
 
 Pass flags to skip the prompts:
