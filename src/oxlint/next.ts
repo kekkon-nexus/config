@@ -15,6 +15,6 @@ const config = defineConfig({
 			reactRefreshNext.rules["react/only-export-components"][1],
 		],
 	},
-});
+} as const);
 
 export default config;

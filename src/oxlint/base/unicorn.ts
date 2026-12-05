@@ -142,6 +142,6 @@ const config = defineConfig({
 		"unicorn/text-encoding-identifier-case": "error",
 		"unicorn/throw-new-error": "error",
 	},
-});
+} as const);
 
 export default config;

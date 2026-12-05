@@ -8,6 +8,6 @@ const config = defineConfig({
 		node: true,
 	},
 	plugins: ["node"],
-});
+} as const);
 
 export default config;

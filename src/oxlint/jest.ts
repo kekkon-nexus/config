@@ -12,6 +12,6 @@ const config = defineConfig({
 		"jest/no-alias-methods": "warn",
 		"jest/no-deprecated-functions": "warn",
 	},
-});
+} as const);
 
 export default config;

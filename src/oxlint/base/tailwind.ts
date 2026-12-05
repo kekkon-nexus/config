@@ -13,6 +13,6 @@ const config = defineConfig({
 		"better-tailwindcss/no-unknown-classes": "error",
 		"better-tailwindcss/no-unnecessary-whitespace": "warn",
 	},
-});
+} as const);
 
 export default config;

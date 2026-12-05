@@ -7,6 +7,6 @@ const config = defineConfig({
 		"nuxt/no-page-meta-runtime-values": "error",
 		"nuxt/prefer-import-meta": "error",
 	},
-});
+} as const);
 
 export default config;

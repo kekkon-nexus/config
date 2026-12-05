@@ -27,6 +27,6 @@ const config = defineConfig({
 		"jsdoc/require-yields-description": "off",
 		"jsdoc/require-yields-type": "warn",
 	},
-});
+} as const);
 
 export default config;

@@ -44,6 +44,6 @@ const config = defineConfig({
 		"vue/valid-define-props": "error",
 		"vue/valid-next-tick": "error",
 	},
-});
+} as const);
 
 export default config;

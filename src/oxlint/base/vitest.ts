@@ -77,6 +77,6 @@ const config = defineConfig({
 		"vitest/valid-title": "error",
 		"vitest/warn-todo": "off",
 	},
-});
+} as const);
 
 export default config;

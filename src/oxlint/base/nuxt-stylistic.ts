@@ -8,6 +8,6 @@ const config = defineConfig({
 	rules: {
 		"nuxt/nuxt-config-keys-order": "warn",
 	},
-});
+} as const);
 
 export default config;

@@ -8,6 +8,6 @@ const config = defineConfig({
 		browser: true,
 	},
 	plugins: ["jsx-a11y"],
-});
+} as const);
 
 export default config;

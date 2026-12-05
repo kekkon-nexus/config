@@ -43,6 +43,6 @@ const config = defineConfig({
 	singleAttributePerLine: true,
 
 	sortImports: sortImports(),
-});
+} as const);
 
 export default config;

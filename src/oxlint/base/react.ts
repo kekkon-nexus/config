@@ -62,6 +62,6 @@ const config = defineConfig({
 		"react/style-prop-object": "off",
 		"react/void-dom-elements-no-children": "off",
 	},
-});
+} as const);
 
 export default config;

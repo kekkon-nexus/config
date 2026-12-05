@@ -9,6 +9,6 @@ const config = defineConfig({
 		"nextjs/no-html-link-for-pages": "error",
 		"nextjs/no-sync-scripts": "error",
 	},
-});
+} as const);
 
 export default config;

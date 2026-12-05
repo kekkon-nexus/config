@@ -30,6 +30,6 @@ const config = defineConfig({
 		"react/use-memo": "error",
 		"react/void-use-memo": "off",
 	},
-});
+} as const);
 
 export default config;

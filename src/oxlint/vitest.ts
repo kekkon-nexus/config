@@ -12,6 +12,6 @@ const config = defineConfig({
 		"vitest/no-unneeded-async-expect-function": "warn",
 		"vitest/prefer-called-exactly-once-with": "warn",
 	},
-});
+} as const);
 
 export default config;

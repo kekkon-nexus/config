@@ -19,6 +19,6 @@ const config = defineConfig({
 			specifier: "eslint-plugin-better-tailwindcss",
 		},
 	],
-});
+} as const);
 
 export default config;

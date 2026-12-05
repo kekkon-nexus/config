@@ -64,6 +64,6 @@ const config = defineConfig({
 		"jest/valid-expect-in-promise": "error",
 		"jest/valid-title": "error",
 	},
-});
+} as const);
 
 export default config;

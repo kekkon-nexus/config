@@ -15,6 +15,6 @@ const config = defineConfig({
 			{ treatUndefinedAsUnspecified: false },
 		],
 	},
-});
+} as const);
 
 export default config;

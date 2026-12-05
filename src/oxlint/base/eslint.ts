@@ -191,6 +191,6 @@ const config = defineConfig({
 		"vars-on-top": "off",
 		"yoda": "off",
 	},
-});
+} as const);
 
 export default config;

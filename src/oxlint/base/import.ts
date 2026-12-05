@@ -37,6 +37,6 @@ const config = defineConfig({
 		"import/prefer-default-export": "off",
 		"import/unambiguous": "off",
 	},
-});
+} as const);
 
 export default config;

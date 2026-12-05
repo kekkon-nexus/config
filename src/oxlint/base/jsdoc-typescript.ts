@@ -11,6 +11,6 @@ const config = defineConfig({
 		"jsdoc/require-property-type": "off",
 		"jsdoc/require-returns-type": "off",
 	},
-});
+} as const);
 
 export default config;

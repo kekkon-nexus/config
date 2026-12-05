@@ -11,6 +11,6 @@ const config = defineConfig({
 			{ allowConstantExport: true, allowCompoundComponents: true },
 		],
 	},
-});
+} as const);
 
 export default config;

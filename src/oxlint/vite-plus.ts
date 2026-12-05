@@ -14,6 +14,6 @@ const config = defineConfig({
 	rules: {
 		"vite-plus/prefer-vite-plus-imports": "error",
 	},
-});
+} as const);
 
 export default config;

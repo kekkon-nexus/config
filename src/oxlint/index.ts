@@ -14,6 +14,6 @@ const config = defineConfig({
 	},
 
 	extends: [javascript, jsdoc, typescript, imp, unicorn, browser, node],
-});
+} as const);
 
 export default config;

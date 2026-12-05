@@ -116,6 +116,6 @@ const config = defineConfig({
 		"typescript/unified-signatures": "error",
 		"typescript/use-unknown-in-catch-callback-variable": "error",
 	},
-});
+} as const);
 
 export default config;

@@ -11,6 +11,6 @@ const config = defineConfig({
 		"vue/require-default-prop": "warn",
 		"vue/require-prop-types": "warn",
 	},
-});
+} as const);
 
 export default config;

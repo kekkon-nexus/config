@@ -32,6 +32,6 @@ const config = defineConfig({
 			},
 		],
 	},
-});
+} as const);
 
 export default config;

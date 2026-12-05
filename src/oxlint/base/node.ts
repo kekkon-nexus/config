@@ -15,6 +15,6 @@ const config = defineConfig({
 		"node/no-sync": "off",
 		"node/no-top-level-await": "off",
 	},
-});
+} as const);
 
 export default config;

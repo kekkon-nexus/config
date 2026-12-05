@@ -8,6 +8,6 @@ const config = defineConfig({
 		"react-perf/jsx-no-new-function-as-prop": "error",
 		"react-perf/jsx-no-new-object-as-prop": "error",
 	},
-});
+} as const);
 
 export default config;

@@ -24,6 +24,6 @@ const config = defineConfig({
 		"typescript/prefer-regexp-exec": "warn",
 		"typescript/prefer-string-starts-ends-with": "warn",
 	},
-});
+} as const);
 
 export default config;

@@ -125,6 +125,6 @@ const config = defineConfig({
 		"valid-typeof": ["error", { requireStringLiterals: true }],
 		"vars-on-top": "warn",
 	},
-});
+} as const);
 
 export default config;

@@ -53,6 +53,6 @@ const config = defineConfig({
 		"typescript/triple-slash-reference": "warn",
 		"typescript/unified-signatures": "warn",
 	},
-});
+} as const);
 
 export default config;

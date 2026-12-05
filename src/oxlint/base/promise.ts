@@ -20,6 +20,6 @@ const config = defineConfig({
 		"promise/spec-only": "off",
 		"promise/valid-params": "warn",
 	},
-});
+} as const);
 
 export default config;

@@ -25,6 +25,6 @@ const config = defineConfig({
 		"nextjs/no-typos": "warn",
 		"nextjs/no-unwanted-polyfillio": "warn",
 	},
-});
+} as const);
 
 export default config;

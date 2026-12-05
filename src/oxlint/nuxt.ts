@@ -24,6 +24,6 @@ const config = defineConfig({
 	globals: {
 		$fetch: "readonly",
 	},
-});
+} as const);
 
 export default config;

@@ -9,6 +9,6 @@ const config = defineConfig({
 		"vue/no-multiple-slot-args": "warn",
 		"vue/no-required-prop-with-default": "warn",
 	},
-});
+} as const);
 
 export default config;

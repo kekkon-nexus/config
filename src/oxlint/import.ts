@@ -11,6 +11,6 @@ const config = defineConfig({
 		"import/namespace": ["error", { allowComputed: true }],
 		"import/no-mutable-exports": "warn",
 	},
-});
+} as const);
 
 export default config;
