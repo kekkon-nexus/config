@@ -1,11 +1,12 @@
-import browser from "@kekkon-nexus/config/oxlint/browser";
-import imp from "@kekkon-nexus/config/oxlint/import";
-import javascript from "@kekkon-nexus/config/oxlint/javascript";
-import jsdoc from "@kekkon-nexus/config/oxlint/jsdoc";
-import node from "@kekkon-nexus/config/oxlint/node";
-import typescript from "@kekkon-nexus/config/oxlint/typescript";
-import unicorn from "@kekkon-nexus/config/oxlint/unicorn";
 import { defineConfig } from "oxlint";
+
+import browser from "#/oxlint/browser";
+import imp from "#/oxlint/import";
+import javascript from "#/oxlint/javascript";
+import jsdoc from "#/oxlint/jsdoc";
+import node from "#/oxlint/node";
+import typescript from "#/oxlint/typescript";
+import unicorn from "#/oxlint/unicorn";
 
 const config = defineConfig({
 	categories: {

@@ -1,5 +1,6 @@
-import jestBase from "@kekkon-nexus/config/oxlint/base/jest";
 import { defineConfig } from "oxlint";
+
+import jestBase from "#/oxlint/base/jest";
 
 const config = defineConfig({
 	extends: [jestBase],

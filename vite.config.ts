@@ -14,6 +14,16 @@ export default defineConfig({
 			typeCheck: true,
 		},
 	},
+	pack: {
+		entry: ["src/**/*.ts"],
+		unbundle: true,
+		fixedExtension: false,
+		dts: { generator: "tsrs" },
+		sourcemap: true,
+		deps: {
+			neverBundle: [/^#\//u, "@commitlint/types"],
+		},
+	},
 	staged: {
 		"*": "vp check --fix --no-error-on-unmatched-pattern",
 	},

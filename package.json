@@ -11,6 +11,7 @@
 	"repository": "kekkon-nexus/config",
 	"workspaces": {
 		"packages": [
+			".",
 			"packages/*"
 		],
 		"catalog": {
@@ -70,50 +71,68 @@
 		"src/ts"
 	],
 	"type": "module",
+	"imports": {
+		"#/*": "./src/*.ts"
+	},
 	"exports": {
 		"./editorconfig": "./.editorconfig",
 		"./vscode/*": "./.vscode/*.json",
 		"./ts": "./src/ts/tsconfig.json",
 		"./ts/*": "./src/ts/tsconfig.*.json",
-		"./commitlint": {
-			"dev": "./src/commitlint/index.ts",
-			"types": "./dist/commitlint/index.d.ts",
-			"default": "./dist/commitlint/index.js"
-		},
-		"./commitlint/*": {
-			"dev": "./src/commitlint/*.ts",
-			"types": "./dist/commitlint/*.d.ts",
-			"default": "./dist/commitlint/*.js"
-		},
-		"./oxfmt": {
-			"dev": "./src/oxfmt/index.ts",
-			"types": "./dist/oxfmt/index.d.ts",
-			"default": "./dist/oxfmt/index.js"
-		},
-		"./oxlint": {
-			"dev": "./src/oxlint/index.ts",
-			"types": "./dist/oxlint/index.d.ts",
-			"default": "./dist/oxlint/index.js"
-		},
-		"./oxlint/*": {
-			"dev": "./src/oxlint/*.ts",
-			"types": "./dist/oxlint/*.d.ts",
-			"default": "./dist/oxlint/*.js"
-		},
+		"./commitlint": "./src/commitlint/index.ts",
+		"./commitlint/*": "./src/commitlint/*.ts",
+		"./oxfmt": "./src/oxfmt/index.ts",
+		"./oxlint": "./src/oxlint/index.ts",
+		"./oxlint/*": "./src/oxlint/*.ts",
 		"./package.json": "./package.json"
 	},
 	"publishConfig": {
+		"imports": {
+			"#/*": {
+				"types": "./dist/*.d.ts",
+				"default": "./dist/*.js"
+			}
+		},
+		"exports": {
+			"./editorconfig": "./.editorconfig",
+			"./vscode/*": "./.vscode/*.json",
+			"./ts": "./src/ts/tsconfig.json",
+			"./ts/*": "./src/ts/tsconfig.*.json",
+			"./commitlint": {
+				"types": "./dist/commitlint/index.d.ts",
+				"default": "./dist/commitlint/index.js"
+			},
+			"./commitlint/*": {
+				"types": "./dist/commitlint/*.d.ts",
+				"default": "./dist/commitlint/*.js"
+			},
+			"./oxfmt": {
+				"types": "./dist/oxfmt/index.d.ts",
+				"default": "./dist/oxfmt/index.js"
+			},
+			"./oxlint": {
+				"types": "./dist/oxlint/index.d.ts",
+				"default": "./dist/oxlint/index.js"
+			},
+			"./oxlint/*": {
+				"types": "./dist/oxlint/*.d.ts",
+				"default": "./dist/oxlint/*.js"
+			},
+			"./package.json": "./package.json"
+		},
 		"access": "public",
 		"provenance": true,
 		"registry": "https://registry.npmjs.org/"
 	},
 	"scripts": {
 		"prepare": "vp config",
-		"fmt": "NODE_OPTIONS=--conditions=dev vp fmt",
-		"lint": "NODE_OPTIONS=--conditions=dev vp lint",
-		"test": "NODE_OPTIONS=--conditions=dev vp test",
-		"prepack": "tsrs -p tsconfig.build.json",
-		"pack": "bun pm pack && bun pm pack --cwd packages/create --destination ../..",
+		"fmt": "vp fmt",
+		"lint": "vp lint",
+		"test": "vp test",
+		"prepack": "vp pack && bun scripts/publish-config.ts",
+		"postpack": "bun scripts/publish-config.ts restore",
+		"pack:tgz": "bun pm pack",
+		"pack:tgz:all": "bun run --filter '*' --parallel pack:tgz",
 		"bump": "bun run scripts/bump.ts"
 	},
 	"dependencies": {

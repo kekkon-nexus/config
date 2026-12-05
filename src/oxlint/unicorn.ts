@@ -1,5 +1,6 @@
-import unicornBase from "@kekkon-nexus/config/oxlint/base/unicorn";
 import { defineConfig } from "oxlint";
+
+import unicornBase from "#/oxlint/base/unicorn";
 
 const config = defineConfig({
 	extends: [unicornBase],

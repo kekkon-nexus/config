@@ -1,5 +1,6 @@
-import tailwindBase from "@kekkon-nexus/config/oxlint/base/tailwind";
 import { defineConfig } from "oxlint";
+
+import tailwindBase from "#/oxlint/base/tailwind";
 
 try {
 	import.meta.resolve("eslint-plugin-better-tailwindcss");

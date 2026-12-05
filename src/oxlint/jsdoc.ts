@@ -1,5 +1,6 @@
-import jsdocBase from "@kekkon-nexus/config/oxlint/base/jsdoc";
 import { defineConfig } from "oxlint";
+
+import jsdocBase from "#/oxlint/base/jsdoc";
 
 const config = defineConfig({
 	extends: [jsdocBase],

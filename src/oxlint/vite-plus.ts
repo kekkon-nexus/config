@@ -1,5 +1,6 @@
-import vitest from "@kekkon-nexus/config/oxlint/vitest";
 import { defineConfig } from "oxlint";
+
+import vitest from "#/oxlint/vitest";
 
 const config = defineConfig({
 	extends: [vitest],

@@ -1,7 +1,8 @@
-import vueBase from "@kekkon-nexus/config/oxlint/base/vue";
-import vueRecommended from "@kekkon-nexus/config/oxlint/base/vue-recommended";
-import vueStronglyRecommended from "@kekkon-nexus/config/oxlint/base/vue-strongly-recommended";
 import { defineConfig } from "oxlint";
+
+import vueBase from "#/oxlint/base/vue";
+import vueRecommended from "#/oxlint/base/vue-recommended";
+import vueStronglyRecommended from "#/oxlint/base/vue-strongly-recommended";
 
 const config = defineConfig({
 	extends: [vueRecommended, vueStronglyRecommended, vueBase],

@@ -15,20 +15,25 @@
 	],
 	"type": "module",
 	"exports": {
-		".": {
-			"dev": "./src/index.ts",
-			"types": "./dist/index.d.ts",
-			"default": "./dist/index.js"
-		},
+		".": "./src/index.ts",
 		"./package.json": "./package.json"
 	},
 	"publishConfig": {
+		"exports": {
+			".": {
+				"types": "./dist/index.d.ts",
+				"default": "./dist/index.js"
+			},
+			"./package.json": "./package.json"
+		},
 		"access": "public",
 		"provenance": true,
 		"registry": "https://registry.npmjs.org/"
 	},
 	"scripts": {
-		"prepack": "tsrs -p tsconfig.build.json",
+		"prepack": "vp pack && bun ../../scripts/publish-config.ts",
+		"postpack": "bun ../../scripts/publish-config.ts restore",
+		"pack:tgz": "bun pm pack --destination ../..",
 		"test": "vp test"
 	},
 	"dependencies": {

@@ -1,5 +1,6 @@
-import nodeBase from "@kekkon-nexus/config/oxlint/base/node";
 import { defineConfig } from "oxlint";
+
+import nodeBase from "#/oxlint/base/node";
 
 const config = defineConfig({
 	extends: [nodeBase],

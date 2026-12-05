@@ -1,5 +1,6 @@
-import jsxA11yBase from "@kekkon-nexus/config/oxlint/base/jsx-a11y";
 import { defineConfig } from "oxlint";
+
+import jsxA11yBase from "#/oxlint/base/jsx-a11y";
 
 const config = defineConfig({
 	extends: [jsxA11yBase],

@@ -1,7 +1,8 @@
-import jsdocTypescript from "@kekkon-nexus/config/oxlint/base/jsdoc-typescript";
-import typescriptBase from "@kekkon-nexus/config/oxlint/base/typescript";
-import typescriptStylistic from "@kekkon-nexus/config/oxlint/base/typescript-stylistic";
 import { defineConfig } from "oxlint";
+
+import jsdocTypescript from "#/oxlint/base/jsdoc-typescript";
+import typescriptBase from "#/oxlint/base/typescript";
+import typescriptStylistic from "#/oxlint/base/typescript-stylistic";
 
 const config = defineConfig({
 	plugins: ["typescript"],

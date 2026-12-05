@@ -1,6 +1,7 @@
-import eslintBase from "@kekkon-nexus/config/oxlint/base/eslint";
-import promiseBase from "@kekkon-nexus/config/oxlint/base/promise";
 import { defineConfig } from "oxlint";
+
+import eslintBase from "#/oxlint/base/eslint";
+import promiseBase from "#/oxlint/base/promise";
 
 const config = defineConfig({
 	extends: [eslintBase, promiseBase],

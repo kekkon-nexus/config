@@ -1,7 +1,8 @@
-import nuxtBase from "@kekkon-nexus/config/oxlint/base/nuxt";
-import nuxtStylistic from "@kekkon-nexus/config/oxlint/base/nuxt-stylistic";
-import vue from "@kekkon-nexus/config/oxlint/vue";
 import { defineConfig } from "oxlint";
+
+import nuxtBase from "#/oxlint/base/nuxt";
+import nuxtStylistic from "#/oxlint/base/nuxt-stylistic";
+import vue from "#/oxlint/vue";
 
 try {
 	import.meta.resolve("@nuxt/eslint-plugin");
