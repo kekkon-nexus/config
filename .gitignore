@@ -1,7 +1,8 @@
 node_modules/
 
 /dist/
-packages/*/dist/
+/packages/*/dist/
 *.tsbuildinfo
-kekkon-nexus-*.tgz
+
+/kekkon-nexus-*-*.tgz
 package.json.bak
