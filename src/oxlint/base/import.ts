@@ -31,7 +31,7 @@ const config = defineConfig({
 		"import/no-namespace": "off",
 		"import/no-nodejs-modules": "off",
 		"import/no-relative-parent-imports": "off",
-		"import/no-self-import": "off",
+		"import/no-self-import": "warn",
 		"import/no-unassigned-import": "off",
 		"import/no-webpack-loader-syntax": "off",
 		"import/prefer-default-export": "off",
