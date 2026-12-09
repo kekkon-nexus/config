@@ -5,6 +5,8 @@ updates:
     directory: /
     schedule:
       interval: daily
+    cooldown:
+      default-days: 0
     commit-message:
       prefix: ":arrow_up: build(deps)"
       prefix-development: ":arrow_up: build(deps-dev)"
