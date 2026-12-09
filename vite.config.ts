@@ -23,7 +23,7 @@ export default defineConfig({
 
 		entry: ["src/**/*.ts", "!src/**/*.test.ts"],
 		deps: {
-			neverBundle: [/^#\//u, "@commitlint/types"],
+			neverBundle: [/^#\//u],
 		},
 
 		unbundle: true,
