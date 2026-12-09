@@ -130,7 +130,7 @@
 		"fmt": "vp fmt",
 		"lint": "vp lint",
 		"test": "vp test",
-		"build": "vp pack",
+		"build": "vp pack --filter .",
 		"prepack": "bun run build && bun scripts/publish-config.ts",
 		"postpack": "bun scripts/publish-config.ts restore",
 		"pack:tgz": "bun pm pack",

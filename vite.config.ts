@@ -19,6 +19,8 @@ export default defineConfig({
 	},
 
 	pack: {
+		workspace: [".", "packages/*"],
+
 		entry: ["src/**/*.ts", "!src/**/*.test.ts"],
 		deps: {
 			neverBundle: [/^#\//u, "@commitlint/types"],

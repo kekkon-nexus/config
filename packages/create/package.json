@@ -31,7 +31,7 @@
 		"registry": "https://registry.npmjs.org/"
 	},
 	"scripts": {
-		"build": "vp pack",
+		"build": "vp pack --filter .",
 		"prepack": "bun run build && bun ../../scripts/publish-config.ts",
 		"postpack": "bun ../../scripts/publish-config.ts restore",
 		"pack:tgz": "bun pm pack --destination ../..",
