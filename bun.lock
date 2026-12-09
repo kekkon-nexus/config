@@ -5,9 +5,9 @@
     "": {
       "name": "@kekkon-nexus/config",
       "dependencies": {
-        "@commitlint/config-conventional": "catalog:prod",
-        "@commitlint/format": "catalog:prod",
-        "commitlint-config-gitmoji": "catalog:prod",
+        "@commitlint/config-conventional": "catalog:",
+        "@commitlint/format": "catalog:",
+        "commitlint-config-gitmoji": "catalog:",
       },
       "devDependencies": {
         "@commitlint/cli": "catalog:",
@@ -75,13 +75,15 @@
   },
   "overrides": {
     "@commitlint/types": "catalog:",
-    "conventional-commits-parser": "^7",
     "vite": "catalog:",
   },
   "catalog": {
-    "@commitlint/cli": "^21.2.4",
-    "@commitlint/types": "^21.2.3",
+    "@commitlint/cli": "^21.3.0",
+    "@commitlint/config-conventional": "^21.3.0",
+    "@commitlint/format": "^21.3.0",
+    "@commitlint/types": "^21.3.0",
     "@types/bun": "latest",
+    "commitlint-config-gitmoji": "^2.3.1",
     "oxfmt": ">=0.82.0 <1",
     "oxlint": "^1.97.0",
     "tsrs": "^7.1.0-rc.1",
@@ -96,11 +98,6 @@
       "@optique/run": "^1.4.0",
       "magic-string": "^1.4.5",
       "oxc-parser": ">=0.161.0 <1",
-    },
-    "prod": {
-      "@commitlint/config-conventional": "^21.2.4",
-      "@commitlint/format": "^21.2.3",
-      "commitlint-config-gitmoji": "^2.3.1",
     },
     "test": {
       "ajv": "^8.20.0",
