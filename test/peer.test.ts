@@ -4,7 +4,7 @@ import { describe, expect, it } from "vite-plus/test";
 
 interface Manifest {
 	dependencies: Record<string, string>;
-	peerDependencies: Record<string, string>;
+	workspaces: { catalog: Record<string, string> };
 }
 
 const require = createRequire(import.meta.url);
@@ -17,7 +17,7 @@ describe("peers bundled by vite-plus", () => {
 	it.each(["oxfmt", "oxlint", "tsrs"])(
 		"%s starts at the bundled version",
 		(name) => {
-			expect(minimum(root.peerDependencies[name] ?? "")).toBe(
+			expect(minimum(root.workspaces.catalog[name] ?? "")).toBe(
 				minimum(vitePlus.dependencies[name] ?? ""),
 			);
 		},
